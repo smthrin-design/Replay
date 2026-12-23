@@ -154,7 +154,7 @@ button.sltile.used{opacity:.25}.sltile.ts,.sllegend .ts{background:#3f7fd1;color
 .shake{animation:shake .35s}@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
 .lwk{color:var(--lime)}.lwhit.blue{background:#8f74ff44}.lwwhy p{margin:6px 0}
 .lwbreak{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.lwtok{display:grid;text-align:center;border:1px solid;border-radius:10px;padding:3px 8px}.lwtok small{font-size:9px;color:var(--mut)}
-.humean{font-size:16px;color:var(--lime)}.saybig{font-size:24px;font-weight:800;color:var(--lime);letter-spacing:.5px;margin:8px 0}.saysmall{color:var(--lime);font-weight:700;margin:4px 0}.savehint{font-size:12px;color:var(--mut);text-align:center;opacity:.7}button.linkbtn{display:inline;width:auto;min-height:0;padding:0;background:none;border:0;color:var(--mut);text-decoration:underline;font-size:12px;box-shadow:none}.gitem.dim{opacity:.55;display:flex;align-items:center;gap:12px;padding:12px}
+.humean{font-size:16px;color:var(--lime)}.saybig{font-size:24px;font-weight:800;color:var(--lime);letter-spacing:.5px;margin:8px 0}.saysmall{color:var(--lime);font-weight:700;margin:4px 0}.shoprow{display:flex;align-items:center;gap:12px}.shoprow>div{flex:1;min-width:0}.shoprow>button,.shoprow>small{flex:none;width:auto}button.sbtn.buy{background:var(--lime);color:#1b2510;font-weight:800;box-shadow:0 3px #789a3d}.savehint{font-size:12px;color:var(--mut);text-align:center;opacity:.7}button.linkbtn{display:inline;width:auto;min-height:0;padding:0;background:none;border:0;color:var(--mut);text-decoration:underline;font-size:12px;box-shadow:none}.gitem.dim{opacity:.55;display:flex;align-items:center;gap:12px;padding:12px}
 .sbtable{display:grid;gap:10px}.sbcol .cap{display:block;margin-bottom:4px}.sbchips{display:flex;flex-wrap:wrap;gap:6px}
 button.sbchip{width:auto;min-height:44px;padding:5px 10px;border-radius:12px;display:grid;line-height:1.15;text-align:left;border:2px solid transparent;opacity:.85}
 button.sbchip b{font-size:16px}button.sbchip small{font-size:10px;opacity:.85}button.sbchip.on{border-color:#fff;opacity:1;box-shadow:0 0 0 3px #ffffff33}
@@ -658,7 +658,7 @@ ${item("✏️", "Fill the gap", "Find the missing word", "begin('gap')")}
 ${item("🧱", "Build it", "Put the sentence in order", "begin('build')")}
 ${item("🧩", "Verb Puzzle", "Pick the verb form that matches who’s doing it", "begin('verb')")}
 ${item("🎯", "Weak words", "Only the cards you miss", "begin('weak')")}</div>
-<h3 class=sec>Shop</h3><div class="panel row"><div><b>Streak freeze</b><p class=sm>Saves your streak if you miss one day. You have ${P.freeze} of 2.</p></div>${P.freeze >= 2 ? "<small>Full</small>" : btn("100 coins", "buyFreeze()", P.coins >= 100 ? "big sbtn" : "sbtn")}</div>`,
+<h3 class=sec>Shop</h3><div class="panel shoprow"><div><b>Streak freeze</b><p class=sm>Saves your streak if you miss one day. You have ${P.freeze} of 2.</p></div>${P.freeze >= 2 ? "<small>Full</small>" : btn("100 coins", "buyFreeze()", P.coins >= 100 ? "sbtn buy" : "sbtn")}</div>`,
     "games",
   );
 }
